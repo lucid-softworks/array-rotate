@@ -1,6 +1,6 @@
 {
   "name": "@lucid-softworks/array-rotate",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "description": "Return an immutable array rotation by an integer offset.",
   "keywords": [
     "array",
